@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEGO Webstore p2</title>
+    <link rel="stylesheet" href="lego2.css">
+</head>
+
+<body>
+    <div id="container">
+        <header>
+            <h1>LEGO webstore</h1>
+            <hr>
+            <nav>
+                <ul>
+                    <li> <a href="lego.html" target="_self">Acceuil</a></li>
+                    <li><a href="lego2.html" target="_self">Acheter</a></li>
+                </ul>
+            </nav>
+            <hr>
+        </header>
+
+        <main>
+            <h1>Acheter des LEGO </h1>
+            <p>Remplissez le formulaire ci-dessous pour commander des LEGO !</p>
+
+            <form action="#">
+                <h3>Informations personnelles</h3>
+                <p>Civilité : </p>
+
+
+                <input id="Mr" type="radio" name="civilite">
+                <label for="Mr">Mr</label>
+                <input type="radio" name="civilite" id="Mme">
+                <label for="Mme">Mme</label>
+                <br>
+                <label for="nom">Nom </label>
+                <br>
+
+                <input type="text" placeholder="ici votre nom">
+                <br>
+                <label for="Prenom">Prenom</label>
+                <br>
+                <input type="text" placeholder="ici votre Prenom">
+                <br>
+                <label for="mail">Mail</label>
+                <br>
+                <input type="text" placeholder="ici votre mail">
+
+
+
+                <h3>Informations de livraison</h3>
+
+                <label for="Quantité commandée">Quantité commandée:</label>
+                <br>
+                <br>
+                <select id="Quantité commandée"> a
+                    <option value="1">1 boite</option>
+                    <option value="2">2 boites</option>
+                    <option value="3">3 boites</option>
+                    <option value="4">4 boites</option>
+                    <option value="5">5 boites</option>
+                </select>
+                <br>
+                <br>
+
+                <textarea placeholder="votre adresse de livraison" name="delivery adress" id="adress"></textarea>
+                <h3>Confirmation</h3>
+                <input id="confirm" type="checkbox" name="conditions">
+                <label for="confirm">J'ai relu ma commande et certifie que ces informations sont correctes</label>
+                <br>
+                <br>
+                
+                <button>Envoyer</button>
+            </form>
+        </main>
+        <hr>
+<br>
+<br>
+
+<footer>
+    <a href="#container">Retour en haut de la Page</a>
+    <p>TP1 : Découverte de HTML et CSS </p>
+    <p>L2 Développement Web - 2018 </p>
+</footer>
+</div>
+</body>
+</html>

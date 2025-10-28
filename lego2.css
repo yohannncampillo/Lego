@@ -1,0 +1,24 @@
+html{
+    background-color: gray;
+}
+body{
+    display: flex;
+    justify-content: center;
+}
+
+#container{
+    background-color: white;
+    width: 800px;
+    ;
+    padding: 50px;
+
+}
+textarea{
+    resize: none;
+    width: 100%;
+    height: 200px;
+}
+
+form input[type=text], input[type=email]{
+    margin-top: 10px;
+}

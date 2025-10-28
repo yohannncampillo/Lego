@@ -1,0 +1,21 @@
+html{
+    background-color: grey;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+}
+#container{
+    background-color: white;
+    width: 800px;
+    
+    padding: 50px;
+
+}
+table,tr,td{
+    border: solid 1px black; 
+border-collapse: collapse;
+padding: 10px;
+text-align: center;
+}
